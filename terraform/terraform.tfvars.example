@@ -1,0 +1,4 @@
+# Copie para terraform.tfvars e troque pelo seu e-mail.
+# O terraform.tfvars fica fora do Git (está no .gitignore).
+alert_email       = "seu-email@exemplo.com"
+monthly_limit_usd = 20
